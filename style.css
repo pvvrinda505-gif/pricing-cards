@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+  background: #eef1f8;
+  color: #1b2440;
+  font-family: Manrope, system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+
+
+/* Heading section */
+.pricing-section {
+  width: 100%;
+  max-width: 62rem;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.pricing-header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.pricing-header p {
+  margin-top: .5rem;
+  color: #64708a;
+}
+
+/* Existing pricing cards */
+.pricing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 62rem;
+}
+
+.pricing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 62rem;
+}
+
+@media (min-width: 48rem) {
+  .pricing { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.plan {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 2rem 1.5rem;
+  background: #fff;
+  border: 1px solid #dde2ef;
+  border-radius: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.plan h2 { margin: 0; font-size: 1.25rem; }
+
+.price {
+  margin: .5rem 0 1.25rem;
+  font-size: 2.75rem;
+  font-weight: 800;
+  letter-spacing: -.02em;
+}
+
+.plan ul {
+  margin: 0 0 2rem;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid #dde2ef;
+  list-style: none;
+}
+
+.plan li { margin-bottom: .6rem; }
+
+.plan li::before {
+  content: "✓";
+  margin-right: .6rem;
+  color: #3346d3;
+  font-weight: 800;
+}
+
+.plan a {
+  margin-top: auto;
+  padding: .8rem 1rem;
+  border: 2px solid #3346d3;
+  border-radius: .6rem;
+  color: #3346d3;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.plan a:hover,
+.plan a:focus-visible { background: #3346d3; color: #fff; }
+
+.plan a:focus-visible { outline: 3px solid #f2a900; outline-offset: 3px; }
+
+/* Highlighted plan */
+.plan.featured {
+  background: #1f2a78;
+  border-color: #1f2a78;
+  color: #fff;
+  box-shadow: 0 1.25rem 2.5rem rgb(31 42 120 / .3);
+}
+
+.featured ul { border-color: #4a56a6; }
+.featured li::before { color: #ffd166; }
+.featured a { background: #ffd166; border-color: #ffd166; color: #1b2440; }
+.featured a:hover,
+.featured a:focus-visible { background: #fff; border-color: #fff; color: #1b2440; }
